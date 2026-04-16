@@ -1,0 +1,43 @@
+# Entorno y secretos
+.env
+.env.*
+!.env.example
+
+# Python cache/bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Entornos virtuales
+.venv/
+venv/
+env/
+
+# Conda / Jupyter
+.ipynb_checkpoints/
+
+# Build / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Test / coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# IDE / editor
+.vscode/
+.idea/
+.DS_Store
+
+# Streamlit cache/config local
+.streamlit/
+
+# Base vectorial local y artefactos RAG
+chroma_db/
+
+# Logs
+*.log
